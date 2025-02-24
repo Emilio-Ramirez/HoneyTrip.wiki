@@ -224,3 +224,8 @@ erDiagram
     locations ||--o{ purchase_history : "recorded_at"
     locations ||--o{ user_favorite_locations : "favorited_by"
 ```
+
+## Related Documents
+- For API endpoints using this schema, see [API Endpoints](ApiEndpoints)
+- For data security implementation, see [Security Documentation](Security#data-security)
+- For offline data handling, see [System Overview](SystemOverview#offline-functionality)

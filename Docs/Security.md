@@ -1,4 +1,4 @@
-# Security Documentation - HoneyTrip
+# Security Documentation
 
 ## Overview
 

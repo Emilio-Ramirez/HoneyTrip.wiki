@@ -1,19 +1,24 @@
-# System Overview - HoneyTrip
+# System Overview
 
 ## Core Architecture
 
 ```mermaid
 graph TD
-    Client[Client Browser] --> CF[Cloudflare]
-    Client -- "Offline Data" --> IDB[(IndexedDB)]
-    CF --> Web[Web Server/Remix]
-    Web --> API[API Layer]
-    API --> DB[(Database)]
-    API --> R2[Cloudflare R2]
+    Client[Client Browser<br/>Progressive Web App] --> |"HTTPS/WSS"| CF[Cloudflare<br/>DDoS Protection + CDN]
+    Client -- "Offline Data<br/>Recipes, Trips, Lists" --> IDB[(IndexedDB<br/>Local Storage)]
+    CF --> |"Load Balanced"| Web[Web Server/Remix<br/>Server-Side Rendering]
+    Web --> |"RESTful/GraphQL"| API[API Layer<br/>Authentication + Business Logic]
+    API --> |"Prisma ORM"| DB[(PostgreSQL<br/>Main Database)]
+    API --> |"Binary Data"| R2[Cloudflare R2<br/>Image Storage]
 
-    subgraph Client Storage
-    IDB --> Queue[Sync Queue]
+    subgraph Client Storage [Browser Storage Layer]
+        IDB --> |"Pending Changes"| Queue[Sync Queue<br/>Offline Actions]
     end
+
+    style Client fill:#f9f,stroke:#333,stroke-width:2px,color:#000
+    style CF fill:#bbf,stroke:#333,stroke-width:2px,color:#000
+    style DB fill:#dfd,stroke:#333,stroke-width:2px,color:#000
+    style R2 fill:#dfd,stroke:#333,stroke-width:2px,color:#000
 ```
 
 ## Technology Stack
@@ -90,12 +95,25 @@ The containeriz
 
 ```mermaid
 graph TD
-    A[User Makes Change] --> B{Online?}
-    B -->|Yes| C[Direct API Update]
-    B -->|No| D[Store in Queue]
-    D --> E[Wait for Connection]
-    E --> F[Process Queue]
-    F --> G[Sync with Server]
+    A[User Makes Change<br/>Local Data Modification] --> B{Internet<br/>Connection?}
+    B -->|Yes| C[Direct API Update<br/>Immediate Server Sync]
+    B -->|No| D[Store in Queue<br/>Local Persistence]
+    D --> E[Wait for Connection<br/>Background Monitor]
+    E --> F[Process Queue<br/>Sequential Updates]
+    F --> G[Sync with Server<br/>Conflict Resolution]
+    
+    C --> H[Update Local Cache<br/>Confirmation]
+    G --> H
+    
+    subgraph Offline Handling
+        D
+        E
+        F
+    end
+    
+    style B fill:#ff9,stroke:#333,stroke-width:2px,color:#000
+    style C fill:#9f9,stroke:#333,stroke-width:2px,color:#000
+    style D fill:#f99,stroke:#333,stroke-width:2px,color:#000
 ```
 
 ### Image Handling
@@ -127,10 +145,20 @@ CMD ["npm", "start"]
 
 ```mermaid
 graph LR
-    A[Git Push] --> B[GitHub Actions]
-    B --> C[Run Tests]
-    C --> D[Build Docker]
-    D --> E[Deploy to Cloudflare]
+    A[Git Push<br/>Feature Branch] --> B[GitHub Actions<br/>CI Pipeline Trigger]
+    B --> C[Run Tests<br/>Unit/Integration/E2E]
+    C --> |"Pass"| D[Build Docker<br/>Multi-stage Build]
+    D --> E[Deploy to Cloudflare<br/>Pages + Workers]
+    
+    C --> |"Fail"| F[Notify Team<br/>Slack + Email]
+    E --> G[Post-Deploy Tests<br/>Smoke Tests]
+    G --> |"Pass"| H[Monitor<br/>Performance + Errors]
+    G --> |"Fail"| I[Auto-Rollback<br/>Previous Version]
+    
+    style C fill:#ff9,stroke:#333,stroke-width:2px,color:#000
+    style E fill:#9f9,stroke:#333,stroke-width:2px,color:#000
+    style F fill:#f99,stroke:#333,stroke-width:2px,color:#000
+    style I fill:#f99,stroke:#333,stroke-width:2px,color:#000
 ```
 
 ## Initial Monitoring

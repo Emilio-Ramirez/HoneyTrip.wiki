@@ -1,4 +1,4 @@
-# Climbing Trip Meal Planner Requirements
+# Requirements
 
 ## User Personas
 
