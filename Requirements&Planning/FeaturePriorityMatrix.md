@@ -109,4 +109,7 @@ Features to be considered for future releases.
 - Automated meal planning
 - Complex data visualization
 
-Would you like me to expand on any category or proceed with creating development phases based on this prioritization?
+> **See Also**
+> - [Development Roadmap](DevelopmentRoadmap) for implementation timeline
+> - [Core User Journey](CoreUserJourney) for feature context
+> - [Project Requirements](ProjectRequirements) for detailed specifications
