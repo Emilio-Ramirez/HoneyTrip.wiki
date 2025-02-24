@@ -4,19 +4,18 @@
 
 ## Planning Flows
 
-- [Climbing Trip Meal Planner - User Flow Documentation](#climbing-trip-meal-planner-user-flow-documentation)
-  - [Planning Flows](#planning-flows)
-  - [Pre-Trip Planning Flow Needs More Detail](#pre-trip-planning-flow-needs-more-detail)
-  - [Recipe Management Flow](#recipe-management-flow)
-  - [Offline Data Sync Flow](#offline-data-sync-flow)
-    [User Settings & Preferences Flow](#user-settings--preferences-flow)
-  - [Main Navigation Flow](#main-navigation-flow)
-  - [Local Storage Management Flow](#local-storage-management-flow)
-  - [Conflict Resolution Flow](#conflict-resolution-flow)
-  - [Group Collaboration Flow](#group-collaboration-flow)
-  - [Image Handling Flow](#image-handling-flow)
-  - [Offline Cache Management Flow](#offline-cache-management-flow)
-  <!--toc:end-->
+- [Planning Flows](#planning-flows)
+- [Pre-Trip Planning Flow Needs More Detail](#pre-trip-planning-flow-needs-more-detail)
+- [Recipe Management Flow](#recipe-management-flow)
+- [Offline Data Sync Flow](#offline-data-sync-flow)
+- [User Settings & Preferences Flow](#user-settings--preferences-flow)
+- [Main Navigation Flow](#main-navigation-flow)
+- [Local Storage Management Flow](#local-storage-management-flow)
+- [Conflict Resolution Flow](#conflict-resolution-flow)
+- [Group Collaboration Flow](#group-collaboration-flow)
+- [Image Handling Flow](#image-handling-flow)
+- [Offline Cache Management Flow](#offline-cache-management-flow)
+<!--toc:end-->
 
 ## Pre-Trip Planning Flow Needs More Detail
 
