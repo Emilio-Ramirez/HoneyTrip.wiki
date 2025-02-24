@@ -1,53 +1,102 @@
-# HoneyTrip Wiki Home
+# HoneyTrip Wiki
 
-Welcome to the HoneyTrip project wiki! This documentation serves as a practical guide for understanding and contributing to our climbing trip meal planner.
+Welcome to the HoneyTrip project - your climbing trip meal planner companion. This wiki serves as the central knowledge base for understanding, developing, and contributing to the project.
 
-## Quick Links
+## Quick Navigation
 
-- [Project Requirements (SRS)](link-to-srs)
-- [Technical Architecture](link-to-architecture)
-- [API Documentation](link-to-api-docs)
-- [Testing Strategy](link-to-testing)
-- [Development Guidelines](link-to-dev-guidelines)
+### Planning & Requirements
 
-## Project Overview
+- [Core User Journey](Requirements%26Planning/CoreUserJourney.md)
+- [Project Requirements](Requirements%26Planning/ProjectRequirements.md)
+- [User Flow Diagrams](Requirements%26Planning/UserFlowDiagrams.md)
+- [Data Structure Planning](Requirements%26Planning/DataStructurePlanning.md)
+- [Feature Priority Matrix](Requirements%26Planning/FeaturePriorityMatrix.md)
+- [Development Roadmap](Requirements%26Planning/DevelopmentRoadmap.md)
 
-HoneyTrip is a meal planning application designed for rock climbing trips. Our focus is on creating a practical, user-friendly solution that helps climbers manage their nutrition needs during their adventures.
+## About HoneyTrip
 
-## Development Philosophy
+HoneyTrip is a specialized meal planning application designed for rock climbing trips. We focus on solving real problems that climbers face when planning and executing their nutrition strategy during climbing adventures.
 
-- **Technology Agnostic**: Built with containerization in mind, allowing flexibility in tech choices
-- **Practical First**: Focus on delivering working features over perfect documentation
-- **Iterative Development**: Start small, test early, improve continuously
+### Key Features
 
-## Project Structure
+- Offline-first meal planning
+- Location-aware shopping lists
+- Equipment-based recipe filtering
+- Group trip coordination
+- Expense tracking and sharing
 
-```
-📁 HoneyTrip
-├── 📄 Requirements & Planning
-│   ├── Project Requirements
-│   ├── Core User Journey
-│   ├── Feature Priority Matrix
-│   ├── Data Structure Planning
-│   └── Development Roadmap
-├── 📄 Technical Documentation
-│   ├── Architecture Overview
-│   ├── API Guidelines
-│   └── Database Schema
-└── 📄 Development
-    ├── Setup Guide
-    ├── Contributing Guidelines
-    └── Testing Strategy
+## Development Principles
+
+- **Offline First**: All core features work without internet connection
+- **Mobile Optimized**: Designed for use in remote locations
+- **Community Driven**: Built on real climber experiences and needs
+- **Privacy Focused**: User data protection as a priority
+
+## Project Architecture
+
+### Tech Stack
+
+- Frontend: [TBD]
+- Backend: [TBD]
+- Database: [TBD]
+- Infrastructure: [TBD]
+
+### Key Components
+
+```fs
+📱 Mobile App
+├── Meal Planning Engine
+├── Trip Management System
+├── Shopping List Coordinator
+└── Offline Sync Manager
+
+🖥️ Backend Services
+├── User Management
+├── Recipe Database
+├── Location Services
+└── Group Coordination
 ```
 
 ## Getting Started
 
-1. **For Developers**: See our [setup guide](link-to-setup)
-2. **For Contributors**: Check our [contribution guidelines](link-to-contributing)
-3. **For Reviewers**: Review our [testing strategy](link-to-testing)
+### For Developers
 
-Would you like me to:
+1. Review the [Project Requirements](Requirements%26Planning/ProjectRequirements.md)
+2. Understand the [Core User Journey](Requirements%26Planning/CoreUserJourney.md)
+3. Check the [Development Roadmap](Requirements%26Planning/DevelopmentRoadmap.md)
 
-1. Detail any specific section further?
-2. Create the initial content for any of the linked documents?
-3. Add more practical sections to this home page?
+### For Contributors
+
+- Review our coding standards (TBD)
+- Understanding our git workflow (TBD)
+- How to submit changes (TBD)
+
+## Current Project Status
+
+- Phase: Planning & Requirements Gathering
+- Next Milestone: Architecture Definition
+- Current Focus: User Journey Documentation
+
+## Resources & Links
+
+### External Documentation
+
+- [Design System](TBD)
+- [API Documentation](TBD)
+- [Testing Strategy](TBD)
+
+### Community
+
+- [Issue Tracker](TBD)
+- [Discussion Forum](TBD)
+- [Contributing Guidelines](TBD)
+
+## Recent Updates
+
+- Added Core User Journey documentation
+- Created initial project requirements
+- Established basic wiki structure
+
+---
+
+_Last updated: February 23, 2025_
