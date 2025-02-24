@@ -81,10 +81,10 @@ Welcome to the HoneyTrip project - your climbing trip meal planner companion. Th
 
 ## Documentation
 
-- [System Overview](https://github.com/Emilio-Ramirez/HoneyTrip/wiki/system-overview)
-- [API Endpoints](https://github.com/Emilio-Ramirez/HoneyTrip/wiki/api-endpoints)
-- [Database Schema](https://github.com/Emilio-Ramirez/HoneyTrip/wiki/database-schema)
-- [Security Documentation](https://github.com/Emilio-Ramirez/HoneyTrip/wiki/security)
+- [System Overview](https://github.com/Emilio-Ramirez/HoneyTrip/wiki/SystemOverview)
+- [API Endpoints](https://github.com/Emilio-Ramirez/HoneyTrip/wiki/ApiEndpoints)
+- [Database Schema](https://github.com/Emilio-Ramirez/HoneyTrip/wiki/DatabaseSchema)
+- [Security Documentation](https://github.com/Emilio-Ramirez/HoneyTrip/wiki/Security)
 
 ### Coming Soon
 
