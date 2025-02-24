@@ -1,25 +1,5 @@
 # Climbing Trip Meal Planner Requirements
 
-<!--toc:start-->
-
-- [Climbing Trip Meal Planner Requirements](#climbing-trip-meal-planner-requirements)
-  - [User Personas](#user-personas)
-  - [Core Journey Requirements](#core-journey-requirements)
-    - [Pre-Trip Planning Requirements](#pre-trip-planning-requirements)
-    - [During-Trip Requirements](#during-trip-requirements)
-    - [Post-Trip Requirements](#post-trip-requirements)
-  - [Technical Requirements](#technical-requirements)
-    - [Offline Functionality](#offline-functionality)
-    - [Data Management](#data-management)
-    - [Group Collaboration](#group-collaboration)
-    - [User Interface](#user-interface)
-    - [Security](#security)
-    - [Performance](#performance)
-    - [Integration](#integration)
-    - [Data Backup](#data-backup)
-  - [Administrative Requirements](#administrative-requirements) - [User Management](#user-management) - [Content Management](#content-management) - [Analytics](#analytics) - [Support](#support)
-  <!--toc:end-->
-
 ## User Personas
 
 ### Experienced Local Climber
@@ -214,5 +194,3 @@
 - Tutorial system
 - Error reporting
 - Customer service interface
-
-Would you like me to expand on any of these sections or add additional requirements that might be relevant?

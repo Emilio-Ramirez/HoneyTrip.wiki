@@ -1,4 +1,3 @@
-
 # Development Roadmap
 
 ## Phase 1: MVP (3 months - 6 sprints)
@@ -113,6 +112,21 @@ Focus: Could-Have Features
 - Advanced data recovery options
 - Cost analysis tools
 
+Looking at your document, you have two timeline visualizations - a graph and a Gantt chart. While both provide valuable information, having two different visualizations of the same timeline could be confusing. Here's how we can improve it:
+
+1. Remove one of the visualizations (I recommend keeping the graph TD since it shows dependencies better) and enhance it.
+
+2. Here's the corrected version for the Development Timeline section:
+
+## Timeline Summary
+
+| Phase                       | Duration | Start Date     | End Date      |
+| --------------------------- | -------- | -------------- | ------------- |
+| Phase 1: MVP                | 3 months | March 2025     | May 2025      |
+| Phase 2: Enhanced Features  | 3 months | June 2025      | August 2025   |
+| Phase 3: Mobile Development | 4 months | September 2025 | December 2025 |
+| Phase 4: Advanced Features  | 3 months | January 2026   | March 2026    |
+
 ## Development Timeline
 
 ```mermaid
@@ -150,5 +164,3 @@ graph TD
     Phase2 --> Phase3
     Phase3 --> Phase4
 ```
-
-Would this visualization work better for you? I can also try other diagram types or formats if you'd prefer a different style.
