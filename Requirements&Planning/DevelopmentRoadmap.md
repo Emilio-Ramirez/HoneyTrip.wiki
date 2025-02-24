@@ -118,14 +118,14 @@ Looking at your document, you have two timeline visualizations - a graph and a G
 
 2. Here's the corrected version for the Development Timeline section:
 
-## Timeline Summary
+## Timeline Summary (Updated)
 
-| Phase                       | Duration | Start Date     | End Date      |
-| --------------------------- | -------- | -------------- | ------------- |
-| Phase 1: MVP                | 3 months | March 2025     | May 2025      |
-| Phase 2: Enhanced Features  | 3 months | June 2025      | August 2025   |
-| Phase 3: Mobile Development | 4 months | September 2025 | December 2025 |
-| Phase 4: Advanced Features  | 3 months | January 2026   | March 2026    |
+| Phase                       | Duration | Start Date     | End Date       |
+|----------------------------|----------|----------------|----------------|
+| Phase 1: MVP               | 3 months | March 1, 2025  | May 31, 2025   |
+| Phase 2: Enhanced Features | 3 months | June 1, 2025   | Aug 31, 2025   |
+| Phase 3: Mobile Dev        | 4 months | Sept 1, 2025   | Dec 31, 2025   |
+| Phase 4: Advanced Features | 3 months | Jan 1, 2026    | March 31, 2026 |
 
 ## Development Timeline
 

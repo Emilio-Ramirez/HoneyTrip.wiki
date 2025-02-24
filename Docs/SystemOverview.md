@@ -15,10 +15,6 @@ graph TD
         IDB --> |"Pending Changes"| Queue[Sync Queue<br/>Offline Actions]
     end
 
-    style Client fill:#f9f,stroke:#333,stroke-width:2px,color:#000
-    style CF fill:#bbf,stroke:#333,stroke-width:2px,color:#000
-    style DB fill:#dfd,stroke:#333,stroke-width:2px,color:#000
-    style R2 fill:#dfd,stroke:#333,stroke-width:2px,color:#000
 ```
 
 ## Technology Stack
@@ -101,19 +97,16 @@ graph TD
     D --> E[Wait for Connection<br/>Background Monitor]
     E --> F[Process Queue<br/>Sequential Updates]
     F --> G[Sync with Server<br/>Conflict Resolution]
-    
+
     C --> H[Update Local Cache<br/>Confirmation]
     G --> H
-    
+
     subgraph Offline Handling
         D
         E
         F
     end
-    
-    style B fill:#ff9,stroke:#333,stroke-width:2px,color:#000
-    style C fill:#9f9,stroke:#333,stroke-width:2px,color:#000
-    style D fill:#f99,stroke:#333,stroke-width:2px,color:#000
+
 ```
 
 ### Image Handling
@@ -149,16 +142,12 @@ graph LR
     B --> C[Run Tests<br/>Unit/Integration/E2E]
     C --> |"Pass"| D[Build Docker<br/>Multi-stage Build]
     D --> E[Deploy to Cloudflare<br/>Pages + Workers]
-    
+
     C --> |"Fail"| F[Notify Team<br/>Slack + Email]
     E --> G[Post-Deploy Tests<br/>Smoke Tests]
     G --> |"Pass"| H[Monitor<br/>Performance + Errors]
     G --> |"Fail"| I[Auto-Rollback<br/>Previous Version]
-    
-    style C fill:#ff9,stroke:#333,stroke-width:2px,color:#000
-    style E fill:#9f9,stroke:#333,stroke-width:2px,color:#000
-    style F fill:#f99,stroke:#333,stroke-width:2px,color:#000
-    style I fill:#f99,stroke:#333,stroke-width:2px,color:#000
+
 ```
 
 ## Initial Monitoring

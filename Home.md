@@ -76,7 +76,7 @@ Welcome to the HoneyTrip project - your climbing trip meal planner companion. Th
 ## Current Project Status
 
 - Phase: MVP Development (Phase 1)
-- Timeline: 13 months total (4 phases)
+- Timeline: March 2025 - March 2026 (13 months total)
 - Current Focus: Core Infrastructure & Basic Trip Planning
 
 ## Documentation

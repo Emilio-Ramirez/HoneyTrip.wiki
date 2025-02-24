@@ -18,6 +18,7 @@
 ## Pre-Trip Planning Flow Needs More Detail
 
 ```mermaid
+%%{init: {'theme': 'neutral', 'flowchart': {'curve': 'basis'}}}%%
 graph TD
     A[Start: Open App] --> B[Create New Trip]
     B --> C[Input Trip Details]
@@ -49,6 +50,7 @@ graph TD
 ## Recipe Management Flow
 
 ```mermaid
+%%{init: {'theme': 'neutral', 'flowchart': {'curve': 'basis'}}}%%
 graph TD
     A[Open Recipe Library] --> B[View Categories]
     B --> C{Add New Recipe?}
