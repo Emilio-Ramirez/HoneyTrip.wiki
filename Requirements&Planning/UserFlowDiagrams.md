@@ -1,7 +1,5 @@
 # User Flow Documentation
 
-<!--toc:start-->
-
 ## Planning Flows
 
 - [Planning Flows](#planning-flows)
