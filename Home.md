@@ -6,16 +6,12 @@ Welcome to the HoneyTrip project - your climbing trip meal planner companion. Th
 
 ### Planning & Requirements
 
-- [Core User Journey](Requirements%26Planning/CoreUserJourney.md)
-- [Project Requirements](Requirements%26Planning/ProjectRequirements.md)
-- [User Flow Diagrams](Requirements%26Planning/UserFlowDiagrams.md)
-- [Data Structure Planning](Requirements%26Planning/DataStructurePlanning.md)
-- [Feature Priority Matrix](Requirements%26Planning/FeaturePriorityMatrix.md)
-- [Development Roadmap](Requirements%26Planning/DevelopmentRoadmap.md)
-
-## About HoneyTrip
-
-HoneyTrip is a specialized meal planning application designed for rock climbing trips. We focus on solving real problems that climbers face when planning and executing their nutrition strategy during climbing adventures.
+- [Core User Journey](https://github.com/Emilio-Ramirez/HoneyTrip/wiki/CoreUserJourney)
+- [Project Requirements](https://github.com/Emilio-Ramirez/HoneyTrip/wiki/ProjectRequirements)
+- [User Flow Diagrams](https://github.com/Emilio-Ramirez/HoneyTrip/wiki/UserFlowDiagrams#offline-data-sync-flow)
+- [Data Structure Planning](https://github.com/Emilio-Ramirez/HoneyTrip/wiki/DataStructurePlanning)
+- [Feature Priority Matrix](https://github.com/Emilio-Ramirez/HoneyTrip/wiki/FeaturePriorityMatrix)
+- [Development Roadmap](https://github.com/Emilio-Ramirez/HoneyTrip/wiki/DevelopmentRoadmap)
 
 ### Key Features
 
@@ -50,6 +46,12 @@ HoneyTrip is a specialized meal planning application designed for rock climbing 
 ├── Shopping List Coordinator
 └── Offline Sync Manager
 
+🌐 Web Application
+├── Recipe Management Interface
+├── Trip Planning Dashboard
+├── Group Coordination Portal
+└── Account Management
+
 🖥️ Backend Services
 ├── User Management
 ├── Recipe Database
@@ -61,9 +63,9 @@ HoneyTrip is a specialized meal planning application designed for rock climbing 
 
 ### For Developers
 
-1. Review the [Project Requirements](Requirements%26Planning/ProjectRequirements.md)
-2. Understand the [Core User Journey](Requirements%26Planning/CoreUserJourney.md)
-3. Check the [Development Roadmap](Requirements%26Planning/DevelopmentRoadmap.md)
+1. Review the [Project Requirements](https://github.com/Emilio-Ramirez/HoneyTrip/wiki/ProjectRequirements)
+2. Understand the [Core User Journey](https://github.com/Emilio-Ramirez/HoneyTrip/wiki/CoreUserJourney)
+3. Check the [Development Roadmap](https://github.com/Emilio-Ramirez/HoneyTrip/wiki/DevelopmentRoadmap)
 
 ### For Contributors
 
@@ -91,11 +93,9 @@ HoneyTrip is a specialized meal planning application designed for rock climbing 
 - [Discussion Forum](TBD)
 - [Contributing Guidelines](TBD)
 
-## Recent Updates
+### ChangeLog
 
-- Added Core User Journey documentation
-- Created initial project requirements
-- Established basic wiki structure
+- [ChangeLog](TBD)
 
 ---
 
