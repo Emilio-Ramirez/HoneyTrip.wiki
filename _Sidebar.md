@@ -19,7 +19,7 @@
   - [Group Collaboration](UserFlowDiagrams#group-collaboration-flow)
 
 ## 💾 Technical Documentation
-- [Database Schema](database-schema)
+- [Database Schema](DatabaseSchema)
 - [Data Structure Planning](DataStructurePlanning)
 
 ## 👥 User Personas
