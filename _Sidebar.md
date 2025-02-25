@@ -1,4 +1,3 @@
-
 # HoneyTrip Wiki
 
 ## 📋 Project Overview
@@ -20,7 +19,17 @@
 
 ## 💾 Technical Documentation
 - [Database Schema](DatabaseSchema)
+- [Data Structure Planning](DataStructurePlanning)
+- [System Overview](SystemOverview)
+- [API Endpoints](ApiEndpoints)
+- [API Versioning Strategy](ApiVersioningStrategy)
+- [Security](Security)
+- [Testing Strategy](TestingStrategy)
+- [Error Handling Strategy](ErrorHandlingStrategy)
 
+## 🔧 DevOps & Operations
+- [Deployment Guide](DeploymentGuide)
+- [Telemetry](Telemetry)
 
 ## 👥 User Personas
 - [Experienced Local Climber](CoreUserJourney#experienced-local-climber)
