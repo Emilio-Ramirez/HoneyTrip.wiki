@@ -20,7 +20,7 @@
 
 ## 💾 Technical Documentation
 - [Database Schema](DatabaseSchema)
-- [Data Structure Planning](DataStructurePlanning)
+
 
 ## 👥 User Personas
 - [Experienced Local Climber](CoreUserJourney#experienced-local-climber)
