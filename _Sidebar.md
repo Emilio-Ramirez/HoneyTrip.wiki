@@ -2,7 +2,7 @@
 
 ## 📋 Project Overview
 - [Home](Home)
-- [System Overview]((SystemOverview)
+- [System Overview](SystemOverview)
 - [Core User Journey](CoreUserJourney)
 
 ## 📊 Planning & Requirements
