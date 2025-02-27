@@ -6,7 +6,7 @@
 graph TD
     Client[Client Browser<br/>Progressive Web App] --> |"HTTPS/WSS"| CF[Cloudflare<br/>DDoS Protection + CDN]
     Client -- "Offline Data<br/>Recipes, Trips, Lists" --> IDB[(IndexedDB<br/>Local Storage)]
-    CF --> |"Load Balanced"| Web[Web Server/Remix<br/>Server-Side Rendering]
+    CF --> |"Load Balanced"| Web[Web Server/React<br/>Client-Side Rendering]
     Web --> |"RESTful/GraphQL"| API[API Layer<br/>Authentication + Business Logic]
     API --> |"Prisma ORM"| DB[(PostgreSQL<br/>Main Database)]
     API --> |"Binary Data"| R2[Cloudflare R2<br/>Image Storage]
@@ -29,6 +29,14 @@ graph TD
     - Local data persistence
     - Sync queue for offline changes
     - Trip/Recipe local caching
+
+- **Mobile App** (Future Phase):
+
+  - TBD after web platform stabilization
+  - Will need to consider:
+    - React Native vs Native development
+    - Mobile-specific storage solutions
+    - Push notification requirements
 
 - **Mobile App** (Future Phase):
   - TBD after web platform stabilization

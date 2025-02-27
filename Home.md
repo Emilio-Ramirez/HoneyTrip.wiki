@@ -31,7 +31,7 @@ Welcome to the HoneyTrip project - your climbing trip meal planner companion. Th
 
 ### Tech Stack
 
-- Frontend: Remix
+- Frontend: React Router 7
 - Backend: Node.js
 - Database: PostgreSQL
 - Infrastructure: Cloudflare Pages, R2 Storage
